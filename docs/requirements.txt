@@ -40,5 +40,5 @@ pyyaml-env-tag==1.1
     # via mkdocs
 six==1.17.0
     # via python-dateutil
-watchdog==6.0.0
+watchdog==7.1.1
     # via mkdocs
